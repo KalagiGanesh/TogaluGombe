@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">ತೊಗಲು ಗೊಂಬೆ</string>
+    <string name="live_assist">ಲೈವ್ ಅಸಿಸ್ಟ್</string>
+    <string name="puppet_gallery">ಗೊಂಬೆ ಗ್ಯಾಲರಿ</string>
+    <string name="history">ಇತಿಹಾಸ</string>
+    <string name="puppet_detail">ಗೊಂಬೆ ವಿವರ</string>
+    <string name="history_title">ತೊಗಲು ಗೊಂಬೆಯಾಟದ ಇತಿಹಾಸ</string>
+    <string name="how_puppets_made">ಗೊಂಬೆಗಳನ್ನು ಹೇಗೆ ಮಾಡಲಾಗುತ್ತದೆ</string>
+    <string name="cultural_importance">ಸಾಂಸ್ಕೃತಿಕ ಪ್ರಾಮುಖ್ಯತೆ</string>
+    <string name="video_demo">ವಿಡಿಯೋ ಪ್ರಾತ್ಯಕ್ಷಿಕೆ</string>
+
+    <string name="history_content">ತೊಗಲು ಗೊಂಬೆಯಾಟವು ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಸ್ಥಳೀಯ ಗೊಂಬೆ ಪ್ರದರ್ಶನವಾಗಿದೆ. \'ತೊಗಲು\' ಎಂದರೆ ಚರ್ಮ ಮತ್ತು \'ಗೊಂಬೆ\' ಎಂದರೆ ಆಟಿಕೆ ಅಥವಾ ಗೊಂಬೆ ಎಂದರ್ಥ. ಈ ಗೊಂಬೆಗಳನ್ನು ಅರೆಪಾರದರ್ಶಕ ಚರ್ಮದಿಂದ ತಯಾರಿಸಲಾಗುತ್ತದೆ, ತರಕಾರಿ ಬಣ್ಣಗಳಿಂದ ಚಿತ್ರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಬಿಳಿ ಬಟ್ಟೆಯ ಪರದೆಯ ಹಿಂದೆ ಆಡಿಸಲಾಗುತ್ತದೆ.\n\ನಈ ಕಲೆ ಹಲವಾರು ಶತಮಾನಗಳಷ್ಟು ಹಳೆಯದು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ರಾಮಾಯಣ ಮತ್ತು ಮಹಾಭಾರತದಂತಹ ಮಹಾಕಾವ್ಯಗಳ ಕಥೆಗಳನ್ನು ಚಿತ್ರಿಸುತ್ತದೆ.</string>
+
+    <string name="making_process">1. ಚರ್ಮದ ಆಯ್ಕೆ (ಸಾಮಾನ್ಯವಾಗಿ ಮೇಕೆ ಚರ್ಮ).\n2. ಚರ್ಮವನ್ನು ಹದಗೊಳಿಸುವುದು ಮತ್ತು ಅರೆಪಾರದರ್ಶಕವಾಗುವವರೆಗೆ ತೆಳುವಾಗಿಸುವುದು.\n3. ಪಾತ್ರವನ್ನು ಬಿಡಿಸುವುದು ಮತ್ತು ಸಂಕೀರ್ಣವಾದ ಕತ್ತರಿಸುವಿಕೆ.\n4. ನೈಸರ್ಗಿಕ ತರಕಾರಿ ಬಣ್ಣಗಳಿಂದ ಚಿತ್ರಿಸುವುದು.\n5. ಆಡಿಸಲು ಬಿದಿರಿನ ಕೋಲುಗಳನ್ನು ಜೋಡಿಸುವುದು.</string>
+
+    <string name="cultural_importance_content">ತೊಗಲು ಗೊಂಬೆಯಾಟವು ನೈತಿಕ ಪಾಠಗಳನ್ನು ತಿಳಿಸುವ ಮತ್ತು ಪುರಾಣಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಶೈಕ್ಷಣಿಕ ಮತ್ತು ಮನರಂಜನೆಯ ಮಾಧ್ಯಮವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.</string>
+
+    <string name="scan_puppet">ಗೊಂಬೆ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ</string>
+    <string name="artist_connect">ಕಲಾವಿದರ ಸಂಪರ್ಕ</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="switch_language">English</string>
+    <string name="book_workshop">ಕಾರ್ಯಾಗಾರ ಕಾಯ್ದಿರಿಸಿ</string>
+    <string name="scan_result_title">ಸ್ಕ್ಯಾನ್ ಫಲಿತಾಂಶ</string>
+    <string name="scanning">ಸ್ಕ್ಯಾನ್ ಆಗುತ್ತಿದೆ...</string>
+    <string name="symbolism">ಸಂಕೇತ</string>
+    <string name="select_play">ನಾಟಕವನ್ನು ಆರಿಸಿ</string>
+    <string name="identified_as">ಗುರುತಿಸಲಾಗಿದೆ: %1$s</string>
+    <string name="role_format">ಪಾತ್ರ: %1$s</string>
+    <string name="traditional_play">ಸಾಂಪ್ರದಾಯಿಕ ಛಾಯಾ ಗೊಂಬೆಯಾಟ</string>
+    <string name="play_duration">ಅವಧಿ: ~45 ನಿಮಿಷಗಳು</string>
+    <string name="camera_permission_denied">ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ</string>
+    <string name="watch_history_video">ಇತಿಹಾಸದ ವಿಡಿಯೋ ವೀಕ್ಷಿಸಿ</string>
+</resources>

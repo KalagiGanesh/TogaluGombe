@@ -1,0 +1,1 @@
+This is a placeholder to ensure the raw directory exists. Please replace puppet_making.mp4 with your actual video file.

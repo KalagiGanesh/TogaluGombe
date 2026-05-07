@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Togalu Gombe"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TogaluGombe">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.liveassist.PlaySelectionActivity"
+            android:label="@string/select_play" />
+
+        <activity
+            android:name=".ui.liveassist.LiveAssistActivity"
+            android:label="@string/live_assist" />
+
+        <activity
+            android:name=".ui.gallery.GalleryActivity"
+            android:label="@string/puppet_gallery" />
+
+        <activity
+            android:name=".ui.detail.DetailActivity"
+            android:label="@string/puppet_detail" />
+
+        <activity
+            android:name=".ui.history.HistoryActivity"
+            android:label="@string/history" />
+
+        <activity
+            android:name=".ui.scan.ScanActivity"
+            android:label="@string/scan_puppet" />
+
+        <activity
+            android:name=".ui.artist.ArtistConnectActivity"
+            android:label="@string/artist_connect" />
+
+    </application>
+
+</manifest>

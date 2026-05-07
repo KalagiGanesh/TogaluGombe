@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Togalu Gombe</string>
+    <string name="live_assist">Live Assist</string>
+    <string name="puppet_gallery">Puppet Gallery</string>
+    <string name="history">History</string>
+    <string name="puppet_detail">Puppet Detail</string>
+    <string name="history_title">History of Togalu Gombeyaata</string>
+    <string name="how_puppets_made">How Puppets are Made</string>
+    <string name="cultural_importance">Cultural Importance</string>
+    <string name="video_demo">Video Demonstration</string>
+
+    <string name="history_content">Togalu Gombeyaata is a puppet show native to the state of Karnataka, India. \'Togalu\' means leather and \'Gombe\' means a doll or a puppet. These puppets are made from translucent leather, painted with vegetable dyes, and are manipulated behind a white cloth screen.\n\nThe art form dates back several centuries and traditionally depicts stories from the epics like Ramayana and Mahabharata. The puppets are known for their intricate perforations which create beautiful shadow patterns when backlit.</string>
+
+    <string name="making_process">1. Selection of leather (usually goat skin).\n2. Treatment and thinning of the leather until it\'s translucent.\n3. Drawing the character and intricate cutting/perforating.\n4. Painting with natural vegetable colors.\n5. Attaching bamboo sticks for manipulation.</string>
+
+    <string name="cultural_importance_content">Togalu Gombeyaata serves as an educational and entertainment medium, conveying moral lessons and preserving mythology. It is often performed during festivals and special village gatherings, bringing communities together through shared storytelling.</string>
+
+    <string name="scan_puppet">Scan Puppet</string>
+    <string name="artist_connect">Artist Connect</string>
+    <string name="language">Language</string>
+    <string name="switch_language">ಕನ್ನಡ</string>
+    <string name="book_workshop">Book Workshop</string>
+    <string name="scan_result_title">Scan Result</string>
+    <string name="scanning">Scanning...</string>
+    <string name="symbolism">Symbolism</string>
+    <string name="select_play">Select Play</string>
+    <string name="identified_as">Identified: %1$s</string>
+    <string name="role_format">Role: %1$s</string>
+    <string name="traditional_play">Traditional Shadow Puppet Play</string>
+    <string name="play_duration">Duration: ~45 mins</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+    <string name="watch_history_video">Watch History Video</string>
+</resources>

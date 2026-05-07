@@ -1,0 +1,37 @@
+# Build objects of different types
+build/
+app/build/
+.gradle/
+local.properties
+
+# Android Studio / IDEA
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.iml
+
+# APKs and outputs
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Other
+captures/
+.externalNativeBuild/
+.cxx/
