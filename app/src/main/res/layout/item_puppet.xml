@@ -4,37 +4,54 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="8dp"
-    app:cardBackgroundColor="@color/background_dark"
-    app:cardCornerRadius="12dp"
-    app:strokeColor="@color/accent_gold"
-    app:strokeWidth="1dp">
+    style="@style/PremiumCard"
+    app:cardElevation="4dp">
 
-    <LinearLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:background="@drawable/traditional_border"
+        android:padding="4dp">
 
-        <ImageView
+        <com.google.android.material.imageview.ShapeableImageView
             android:id="@+id/ivPuppet"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:minHeight="150dp"
-            android:adjustViewBounds="true"
-            android:scaleType="fitCenter"
-            android:src="@android:drawable/ic_menu_gallery"
-            android:background="#0DFFFFFF" />
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/rama"
+            app:layout_constraintDimensionRatio="H,1:1.2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.TogaluGombe.CardImage" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/gradient_overlay_dark"
+            app:layout_constraintBottom_toBottomOf="@id/ivPuppet"
+            app:layout_constraintEnd_toEndOf="@id/ivPuppet"
+            app:layout_constraintStart_toStartOf="@id/ivPuppet"
+            app:layout_constraintTop_toTopOf="@id/ivPuppet" />
 
         <TextView
             android:id="@+id/tvPuppetName"
-            android:layout_width="match_parent"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:padding="12dp"
-            android:gravity="center"
             android:text="Puppet Name"
-            android:textColor="@color/accent_gold"
-            android:textSize="16sp"
-            android:textStyle="bold" />
+            android:textAppearance="@style/TextAppearance.TogaluGombe.TitleMedium"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:shadowColor="@color/black"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            app:layout_constraintBottom_toBottomOf="@id/ivPuppet"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
 
-    </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
 </com.google.android.material.card.MaterialCardView>

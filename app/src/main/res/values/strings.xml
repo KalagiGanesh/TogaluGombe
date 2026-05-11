@@ -1,13 +1,24 @@
 <resources>
     <string name="app_name">Togalu Gombe</string>
+    <string name="app_subtitle">Digital Shadow Theater Companion</string>
+
+    <!-- Home Screen -->
+    <string name="explore_the_art">Explore the Art</string>
     <string name="live_assist">Live Assist</string>
     <string name="puppet_gallery">Puppet Gallery</string>
+    <string name="puppet_scan">Puppet Scan</string>
+    <string name="artist_connect">Artist Connect</string>
+    <string name="history_feed">History Feed</string>
+    <string name="lang_toggle">EN / KN</string>
+
+    <!-- General -->
     <string name="history">History</string>
     <string name="puppet_detail">Puppet Detail</string>
     <string name="history_title">History of Togalu Gombeyaata</string>
     <string name="how_puppets_made">How Puppets are Made</string>
     <string name="cultural_importance">Cultural Importance</string>
     <string name="video_demo">Video Demonstration</string>
+    <string name="the_tradition">The Tradition</string>
 
     <string name="history_content">Togalu Gombeyaata is a puppet show native to the state of Karnataka, India. \'Togalu\' means leather and \'Gombe\' means a doll or a puppet. These puppets are made from translucent leather, painted with vegetable dyes, and are manipulated behind a white cloth screen.\n\nThe art form dates back several centuries and traditionally depicts stories from the epics like Ramayana and Mahabharata. The puppets are known for their intricate perforations which create beautiful shadow patterns when backlit.</string>
 
@@ -16,18 +27,157 @@
     <string name="cultural_importance_content">Togalu Gombeyaata serves as an educational and entertainment medium, conveying moral lessons and preserving mythology. It is often performed during festivals and special village gatherings, bringing communities together through shared storytelling.</string>
 
     <string name="scan_puppet">Scan Puppet</string>
-    <string name="artist_connect">Artist Connect</string>
     <string name="language">Language</string>
     <string name="switch_language">ಕನ್ನಡ</string>
     <string name="book_workshop">Book Workshop</string>
-    <string name="scan_result_title">Scan Result</string>
-    <string name="scanning">Scanning...</string>
+    <string name="scan_result_title">IDENTIFIED CHARACTER</string>
+    <string name="scanning">SCANNING...</string>
+    <string name="start_scanning">START SCANNING</string>
     <string name="symbolism">Symbolism</string>
+    <string name="the_story">The Story</string>
+    <string name="detailed_explanation">Detailed Character Explanation</string>
     <string name="select_play">Select Play</string>
     <string name="identified_as">Identified: %1$s</string>
     <string name="role_format">Role: %1$s</string>
     <string name="traditional_play">Traditional Shadow Puppet Play</string>
-    <string name="play_duration">Duration: ~45 mins</string>
+    <string name="play_duration">Duration</string>
+    <string name="play_duration_format">Duration: %1$s</string>
     <string name="camera_permission_denied">Camera permission denied</string>
     <string name="watch_history_video">Watch History Video</string>
+    <string name="traditional_epics">Traditional Epics</string>
+    <string name="scene_format">SCENE %1$02d</string>
+    <string name="cultural_significance">Cultural Significance</string>
+    <string name="start_narration">Start Narration</string>
+    <string name="story_details">Story Details</string>
+
+    <!-- Epics -->
+    <string name="epic_ramayana">Ramayana</string>
+    <string name="epic_ramayana_subtitle">The Journey of the Righteous Prince</string>
+    <string name="epic_mahabharata">Mahabharata</string>
+    <string name="epic_mahabharata_subtitle">Coming Soon - The Great War of Kurukshetra</string>
+    <string name="epic_dashavatara">Dashavatara</string>
+    <string name="epic_dashavatara_subtitle">Coming Soon - The Ten Avatars of Vishnu</string>
+    <string name="duration_45m">45 mins</string>
+    <string name="duration_60m">60 mins</string>
+    <string name="duration_50m">50 mins</string>
+
+    <!-- Scenes -->
+    <string name="scene_welcome_title">Welcome</string>
+    <string name="scene_welcome_desc">Welcome to the story of Ramayana through Togalu Gombeyaata</string>
+    <string name="scene_welcome_story">Togalu Gombeyaata is a unique shadow puppet tradition of Karnataka. The puppets are made of leather and create magical shadows on a white screen.</string>
+    <string name="scene_welcome_significance">This art form is a bridge between the spiritual and the material world, bringing ancient epics to life in village squares.</string>
+
+    <string name="scene_exile_title">Rama\'s Exile</string>
+    <string name="scene_exile_desc">Rama, Sita and Lakshmana leave for their 14-year exile</string>
+    <string name="scene_exile_story">To uphold his father\'s promise to Kaikeyi, Prince Rama leaves the kingdom of Ayodhya. He is accompanied by his devoted wife Sita and his loyal brother Lakshmana.</string>
+    <string name="scene_exile_significance">Exile symbolizes the sacrifice of personal comfort for the sake of Dharma (righteousness) and filial duty.</string>
+
+    <string name="scene_defeat_title">Surpanakha\'s Defeat</string>
+    <string name="scene_defeat_desc">Lakshmana punishes Surpanakha for her actions</string>
+    <string name="scene_defeat_story">The demoness Surpanakha tries to entice Rama and Lakshmana. When she attacks Sita, Lakshmana cuts off her nose, an act that triggers the great conflict.</string>
+    <string name="scene_defeat_significance">This scene represents the consequences of uncontrolled desire and the protection of the innocent.</string>
+
+    <string name="scene_deer_title">Golden Deer</string>
+    <string name="scene_deer_desc">Maricha lures Rama away in the form of a golden deer</string>
+    <string name="scene_deer_story">Ravana\'s uncle Maricha takes the form of a beautiful golden deer to lure Rama away from the hermitage, leaving Sita vulnerable.</string>
+    <string name="scene_deer_significance">The golden deer represents illusion (Maya) and how external beauty can distract us from our true path.</string>
+
+    <string name="scene_abduction_title">Sita Abduction</string>
+    <string name="scene_abduction_desc">Ravana abducts Sita and takes her to Lanka</string>
+    <string name="scene_abduction_story">In Rama\'s absence, Ravana disguises himself as a sage and kidnaps Sita. Despite the brave resistance of the bird king Jatayu, Ravana carries her away to Lanka.</string>
+    <string name="scene_abduction_significance">This is the turning point of the epic, highlighting the ultimate struggle between good and evil.</string>
+
+    <string name="scene_search_title">Search for Sita</string>
+    <string name="scene_search_desc">Hanuman and the Vanara army begin their search</string>
+    <string name="scene_search_story">Rama meets Sugriva and Hanuman, forming an alliance with the Vanara army. Hanuman takes a leap of faith across the ocean to find Sita in Lanka.</string>
+    <string name="scene_search_significance">Hanuman\'s search symbolizes unwavering devotion and the strength found in selfless service.</string>
+
+    <string name="scene_bridge_title">Building Bridge</string>
+    <string name="scene_bridge_desc">The Vanara army builds a bridge across the ocean</string>
+    <string name="scene_bridge_story">The Vanara army builds the Rama Setu, a bridge across the ocean to reach Lanka. Every creature, large and small, contributes to this massive undertaking.</string>
+    <string name="scene_bridge_significance">The bridge symbolizes unity, determination, and the idea that no task is impossible when working together for a righteous cause.</string>
+
+    <string name="scene_battle_title">Final Battle</string>
+    <string name="scene_battle_desc">The epic final battle between Rama and Ravana</string>
+    <string name="scene_battle_story">The massive battle concludes with Rama defeating Ravana. The 10 heads of Ravana represent the 10 vices that are conquered by Rama\'s arrow of wisdom.</string>
+    <string name="scene_battle_significance">The victory of Rama is the victory of light over darkness and truth over falsehood.</string>
+
+    <!-- Puppets Data -->
+    <string name="puppet_rama_name">Rama</string>
+    <string name="puppet_rama_role">Protagonist - The Seventh Avatar of Vishnu</string>
+    <string name="puppet_rama_desc">The prince of Ayodhya, known for Dharma and his unwavering commitment to truth.</string>
+    <string name="puppet_rama_symb">Rama represents the perfect human being (Maryada Purushottama) and the triumph of righteousness.</string>
+    <string name="puppet_rama_detail">Rama is the central figure of the epic Ramayana. He is depicted in shadow puppets with a bow and arrow, often in a green or blue hue. His character exemplifies the concept of Dharma, showing how a person should live according to moral laws. He is a devoted son, a loving husband, and a just king. His journey through exile and the battle against Ravana serves as a moral guide for millions.</string>
+
+    <string name="puppet_sita_name">Sita</string>
+    <string name="puppet_sita_role">Rama\'s Wife - Incarnation of Lakshmi</string>
+    <string name="puppet_sita_desc">The princess of Janakpur, daughter of Earth, and the epitome of devotion and strength.</string>
+    <string name="puppet_sita_symb">Sita symbolizes purity, sacrifice, and the silent strength of the feminine spirit.</string>
+    <string name="puppet_sita_detail">Sita is the female lead of the Ramayana. Born from the earth, she is known for her resilience. Her decision to follow Rama into exile shows her deep devotion. Even in captivity in Lanka, she remains steadfast and refuses to give in to Ravana\'s threats. In shadow theater, her puppet is often smaller than Rama\'s but intricately carved to show her royal and divine nature.</string>
+
+    <string name="puppet_ravana_name">Ravana</string>
+    <string name="puppet_ravana_role">Antagonist - King of Lanka</string>
+    <string name="puppet_ravana_desc">A brilliant scholar and devotee of Shiva, whose ego led to his downfall.</string>
+    <string name="puppet_ravana_symb">Ravana\'s ten heads represent his immense knowledge but also the ten vices that a human must overcome.</string>
+    <string name="puppet_ravana_detail">Ravana is one of the most complex characters in Hindu mythology. He was a master of the Vedas and a great musician, but his arrogance and abduction of Sita led to his destruction. In shadow puppets, he is the most impressive figure, often very large with ten heads and twenty arms, representing his great power. His defeat by Rama signifies that even the most powerful knowledge is useless without character and humility.</string>
+
+    <string name="puppet_hanuman_name">Hanuman</string>
+    <string name="puppet_hanuman_role">Devotee - The Monkey God</string>
+    <string name="puppet_hanuman_desc">An incarnation of Lord Shiva and the most loyal devotee of Rama.</string>
+    <string name="puppet_hanuman_symb">Hanuman represents the combination of physical strength, mental sharpness, and spiritual devotion.</string>
+    <string name="puppet_hanuman_detail">Hanuman is the ultimate bridge-builder in the Ramayana. He discovers Sita in Lanka and plays a crucial role in the war. He is immortal and is said to be present wherever the name of Rama is chanted. His puppet is dynamic, showing him in a leaping pose or carrying the Sanjeevani mountain. He teaches the power of selfless service and that one can achieve anything through faith.</string>
+
+    <string name="puppet_lakshmana_name">Lakshmana</string>
+    <string name="puppet_lakshmana_role">Rama\'s Brother - Loyal Companion</string>
+    <string name="puppet_lakshmana_desc">The younger brother of Rama, known for his fiery temperament and absolute loyalty.</string>
+    <string name="puppet_lakshmana_symb">Lakshmana represents the spirit of service and the protective nature of family bonds.</string>
+    <string name="puppet_lakshmana_detail">Lakshmana chose to leave his wife Urmila and follow his brother into exile for 14 years. He stayed awake for the entire duration to guard Rama and Sita. His character shows that true loyalty requires immense sacrifice. In shadow theater, he is usually depicted looking similar to Rama but often with slightly different colored clothing or a smaller stature.</string>
+
+    <string name="puppet_jatayu_name">Jatayu</string>
+    <string name="puppet_jatayu_role">Divine Bird - The Martyr</string>
+    <string name="puppet_jatayu_desc">The king of birds who fought Ravana to save Sita from abduction.</string>
+    <string name="puppet_jatayu_symb">Jatayu represents the courage to stand up against evil, even when victory seems impossible.</string>
+    <string name="puppet_jatayu_detail">When Ravana was carrying Sita away, Jatayu was the only one who tried to stop him. Though he was old and Ravana was powerful, he fought until his wings were clipped. He lived long enough to tell Rama which direction Sita was taken. His sacrifice is considered one of the highest acts of Dharma in the epic. His puppet is often a large, majestic bird with movable wings.</string>
+
+    <string name="puppet_sugriva_name">Sugriva</string>
+    <string name="puppet_sugriva_role">Vanara King - Rama\'s Ally</string>
+    <string name="puppet_sugriva_desc">The exiled king of the monkeys who regained his throne with Rama\'s help.</string>
+    <string name="puppet_sugriva_symb">Sugriva represents the importance of friendship and the restoration of justice.</string>
+    <string name="puppet_sugriva_detail">Sugriva and Rama formed an alliance based on mutual help. Rama helped Sugriva defeat his brother Vali, and in return, Sugriva placed the entire Vanara army at Rama\'s disposal. His story shows that even a king can fall from grace and rise again through the right company. His puppet is a regal monkey figure with a crown and royal ornaments.</string>
+
+    <string name="puppet_vibhishana_name">Vibhishana</string>
+    <string name="puppet_vibhishana_role">Righteous Demon - Ravana\'s Brother</string>
+    <string name="puppet_vibhishana_desc">The brother of Ravana who chose to join Rama for the sake of Dharma.</string>
+    <string name="puppet_vibhishana_symb">Vibhishana represents the idea that righteousness transcends family and birth.</string>
+    <string name="puppet_vibhishana_detail">Vibhishana repeatedly advised Ravana to return Sita. When Ravana humiliated and exiled him, he sought refuge with Rama. He provided crucial intelligence that helped Rama win the war. He was later crowned as the King of Lanka. His character is a reminder that one\'s actions and choices define them, not their family background. His puppet is often shown in a meditative or humble posture.</string>
+
+    <string name="puppet_kumbhakarna_name">Kumbhakarna</string>
+    <string name="puppet_kumbhakarna_role">Giant Brother - The Sleeping Warrior</string>
+    <string name="puppet_kumbhakarna_desc">Ravana\'s giant brother who slept for six months at a time.</string>
+    <string name="puppet_kumbhakarna_symb">Kumbhakarna represents wasted potential and the tragic conflict between loyalty and morality.</string>
+    <string name="puppet_kumbhakarna_detail">Kumbhakarna knew that Ravana was wrong, yet he chose to fight for his brother out of loyalty. He was a giant of immense strength. In shadow theater, his puppet is enormous, often requiring two puppeteers to manipulate. His character is tragic because he follows a path he knows is wrong, showing the danger of blind loyalty over ethical reasoning.</string>
+
+    <string name="puppet_surpanakha_name">Surpanakha</string>
+    <string name="puppet_surpanakha_role">Instigator - Ravana\'s Sister</string>
+    <string name="puppet_surpanakha_desc">The demoness whose desire and subsequent rejection led to the war.</string>
+    <string name="puppet_surpanakha_symb">Surpanakha represents the destructive nature of unchecked ego and obsession.</string>
+    <string name="puppet_surpanakha_detail">Surpanakha is the one who told Ravana about Sita\'s beauty after being rejected by Rama and Lakshmana. Her actions were driven by a desire for revenge. In shadow theater, she is often depicted in two forms: a beautiful woman and her original demonic form. Her character is essential for the plot as she is the catalyst for the main conflict of the epic.</string>
+
+    <!-- Artists -->
+    <string name="artist_gunduraju_name">Gunduraju</string>
+    <string name="artist_gunduraju_specialty">Master Puppet Carver</string>
+    <string name="artist_gunduraju_location">Hassan, Karnataka</string>
+
+    <string name="artist_hanumanthappa_name">Hanumanthappa</string>
+    <string name="artist_hanumanthappa_specialty">Traditional Storyteller</string>
+    <string name="artist_hanumanthappa_location">Bellary, Karnataka</string>
+
+    <string name="artist_lakshmanrao_name">Lakshman Rao</string>
+    <string name="artist_lakshmanrao_specialty">Leather Artisan</string>
+    <string name="artist_lakshmanrao_location">Tumkur, Karnataka</string>
+
+    <string name="artist_rameshbhat_name">Ramesh Bhat</string>
+    <string name="artist_rameshbhat_specialty">Stage Performance Lead</string>
+    <string name="artist_rameshbhat_location">Shimoga, Karnataka</string>
+
 </resources>

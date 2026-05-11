@@ -34,10 +34,11 @@ class DetailActivity : BaseActivity() {
         }
 
         puppet?.let {
-            binding.tvDetailName.text = it.name
-            binding.tvDetailRole.text = getString(R.string.role_format, it.role)
-            binding.tvDetailDescription.text = it.description
-            binding.tvDetailSymbolism.text = it.symbolism
+            binding.tvDetailName.text = getString(it.nameResId)
+            binding.tvDetailRole.text = getString(R.string.role_format, getString(it.roleResId))
+            binding.tvDetailDescription.text = getString(it.descriptionResId)
+            binding.tvDetailSymbolism.text = getString(it.symbolismResId)
+            binding.tvDetailedExplanation.text = getString(it.detailedExplanationResId)
             
             Glide.with(this)
                 .load(it.imageResId)

@@ -1,33 +1,183 @@
 <resources>
     <string name="app_name">ತೊಗಲು ಗೊಂಬೆ</string>
+    <string name="app_subtitle">ಡಿಜಿಟಲ್ ಛಾಯಾ ಚಿತ್ರಮಂದಿರ ಸಂಗಾತಿ</string>
+
+    <!-- Home Screen -->
+    <string name="explore_the_art">ಕಲೆಯನ್ನು ಅನ್ವೇಷಿಸಿ</string>
     <string name="live_assist">ಲೈವ್ ಅಸಿಸ್ಟ್</string>
     <string name="puppet_gallery">ಗೊಂಬೆ ಗ್ಯಾಲರಿ</string>
+    <string name="puppet_scan">ಗೊಂಬೆ ಸ್ಕ್ಯಾನ್</string>
+    <string name="artist_connect">ಕಲಾವಿದರ ಸಂಪರ್ಕ</string>
+    <string name="history_feed">ಇತಿಹಾಸ ಫೀಡ್</string>
+    <string name="lang_toggle">EN / KN</string>
+
+    <!-- General -->
     <string name="history">ಇತಿಹಾಸ</string>
     <string name="puppet_detail">ಗೊಂಬೆ ವಿವರ</string>
     <string name="history_title">ತೊಗಲು ಗೊಂಬೆಯಾಟದ ಇತಿಹಾಸ</string>
     <string name="how_puppets_made">ಗೊಂಬೆಗಳನ್ನು ಹೇಗೆ ಮಾಡಲಾಗುತ್ತದೆ</string>
     <string name="cultural_importance">ಸಾಂಸ್ಕೃತಿಕ ಪ್ರಾಮುಖ್ಯತೆ</string>
     <string name="video_demo">ವಿಡಿಯೋ ಪ್ರಾತ್ಯಕ್ಷಿಕೆ</string>
+    <string name="the_tradition">ಸಂಪ್ರದಾಯ</string>
 
-    <string name="history_content">ತೊಗಲು ಗೊಂಬೆಯಾಟವು ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಸ್ಥಳೀಯ ಗೊಂಬೆ ಪ್ರದರ್ಶನವಾಗಿದೆ. \'ತೊಗಲು\' ಎಂದರೆ ಚರ್ಮ ಮತ್ತು \'ಗೊಂಬೆ\' ಎಂದರೆ ಆಟಿಕೆ ಅಥವಾ ಗೊಂಬೆ ಎಂದರ್ಥ. ಈ ಗೊಂಬೆಗಳನ್ನು ಅರೆಪಾರದರ್ಶಕ ಚರ್ಮದಿಂದ ತಯಾರಿಸಲಾಗುತ್ತದೆ, ತರಕಾರಿ ಬಣ್ಣಗಳಿಂದ ಚಿತ್ರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಬಿಳಿ ಬಟ್ಟೆಯ ಪರದೆಯ ಹಿಂದೆ ಆಡಿಸಲಾಗುತ್ತದೆ.\n\ನಈ ಕಲೆ ಹಲವಾರು ಶತಮಾನಗಳಷ್ಟು ಹಳೆಯದು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ರಾಮಾಯಣ ಮತ್ತು ಮಹಾಭಾರತದಂತಹ ಮಹಾಕಾವ್ಯಗಳ ಕಥೆಗಳನ್ನು ಚಿತ್ರಿಸುತ್ತದೆ.</string>
+    <string name="history_content">ತೊಗಲು ಗೊಂಬೆಯಾಟವು ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಸ್ಥಳೀಯ ಗೊಂಬೆ ಪ್ರದರ್ಶನವಾಗಿದೆ. \'ತೊಗಲು\' ಎಂದರೆ ಚರ್ಮ ಮತ್ತು \'ಗೊಂಬೆ\' ಎಂದರೆ ಆಟಿಕೆ ಅಥವಾ ಗೊಂಬೆ ಎಂದರ್ಥ. ಈ ಗೊಂಬೆಗಳನ್ನು ಅರೆಪಾರದರ್ಶಕ ಚರ್ಮದಿಂದ ತಯಾರಿಸಲಾಗುತ್ತದೆ, ತರಕಾರಿ ಬಣ್ಣಗಳಿಂದ ಚಿತ್ರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಬಿಳಿ ಬಟ್ಟೆಯ ಪರದೆಯ ಹಿಂದೆ ಆಡಿಸಲಾಗುತ್ತದೆ.\n\nಈ ಕಲೆ ಹಲವಾರು ಶತಮಾನಗಳಷ್ಟು ಹಳೆಯದು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ರಾಮಾಯಣ ಮತ್ತು ಮಹಾಭಾರತದಂತಹ ಮಹಾಕಾವ್ಯಗಳ ಕಥೆಗಳನ್ನು ಚಿತ್ರಿಸುತ್ತದೆ. ಗೊಂಬೆಗಳು ಅವುಗಳ ಸಂಕೀರ್ಣವಾದ ರಂಧ್ರಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ, ಅವು ಹಿಂಬದಿಯಿಂದ ಬೆಳಕು ಚೆಲ್ಲಿದಾಗ ಸುಂದರವಾದ ನೆರಳಿನ ಮಾದರಿಗಳನ್ನು ಸೃಷ್ಟಿಸುತ್ತವೆ.</string>
 
     <string name="making_process">1. ಚರ್ಮದ ಆಯ್ಕೆ (ಸಾಮಾನ್ಯವಾಗಿ ಮೇಕೆ ಚರ್ಮ).\n2. ಚರ್ಮವನ್ನು ಹದಗೊಳಿಸುವುದು ಮತ್ತು ಅರೆಪಾರದರ್ಶಕವಾಗುವವರೆಗೆ ತೆಳುವಾಗಿಸುವುದು.\n3. ಪಾತ್ರವನ್ನು ಬಿಡಿಸುವುದು ಮತ್ತು ಸಂಕೀರ್ಣವಾದ ಕತ್ತರಿಸುವಿಕೆ.\n4. ನೈಸರ್ಗಿಕ ತರಕಾರಿ ಬಣ್ಣಗಳಿಂದ ಚಿತ್ರಿಸುವುದು.\n5. ಆಡಿಸಲು ಬಿದಿರಿನ ಕೋಲುಗಳನ್ನು ಜೋಡಿಸುವುದು.</string>
 
-    <string name="cultural_importance_content">ತೊಗಲು ಗೊಂಬೆಯಾಟವು ನೈತಿಕ ಪಾಠಗಳನ್ನು ತಿಳಿಸುವ ಮತ್ತು ಪುರಾಣಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಶೈಕ್ಷಣಿಕ ಮತ್ತು ಮನರಂಜನೆಯ ಮಾಧ್ಯಮವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.</string>
+    <string name="cultural_importance_content">ತೊಗಲು ಗೊಂಬೆಯಾಟವು ನೈತಿಕ ಪಾಠಗಳನ್ನು ತಿಳಿಸುವ ಮತ್ತು ಪುರಾಣಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಶೈಕ್ಷಣಿಕ ಮತ್ತು ಮನರಂಜನೆಯ ಮಾಧ್ಯಮವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಇದನ್ನು ಹೆಚ್ಚಾಗಿ ಹಬ್ಬಗಳು ಮತ್ತು ವಿಶೇಷ ಗ್ರಾಮ ಕೂಟಗಳಲ್ಲಿ ಪ್ರದರ್ಶಿಸಲಾಗುತ್ತದೆ, ಹಂಚಿಕೆಯ ಕಥೆ ಹೇಳುವ ಮೂಲಕ ಸಮುದಾಯಗಳನ್ನು ಒಗ್ಗೂಡಿಸುತ್ತದೆ.</string>
 
     <string name="scan_puppet">ಗೊಂಬೆ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ</string>
-    <string name="artist_connect">ಕಲಾವಿದರ ಸಂಪರ್ಕ</string>
     <string name="language">ಭಾಷೆ</string>
     <string name="switch_language">English</string>
     <string name="book_workshop">ಕಾರ್ಯಾಗಾರ ಕಾಯ್ದಿರಿಸಿ</string>
-    <string name="scan_result_title">ಸ್ಕ್ಯಾನ್ ಫಲಿತಾಂಶ</string>
+    <string name="scan_result_title">ಗುರುತಿಸಲಾದ ಪಾತ್ರ</string>
     <string name="scanning">ಸ್ಕ್ಯಾನ್ ಆಗುತ್ತಿದೆ...</string>
+    <string name="start_scanning">ಸ್ಕ್ಯಾನ್ ಪ್ರಾರಂಭಿಸಿ</string>
     <string name="symbolism">ಸಂಕೇತ</string>
+    <string name="the_story">ಕಥೆ</string>
+    <string name="detailed_explanation">ಪಾತ್ರದ ವಿವರವಾದ ವಿವರಣೆ</string>
     <string name="select_play">ನಾಟಕವನ್ನು ಆರಿಸಿ</string>
     <string name="identified_as">ಗುರುತಿಸಲಾಗಿದೆ: %1$s</string>
     <string name="role_format">ಪಾತ್ರ: %1$s</string>
     <string name="traditional_play">ಸಾಂಪ್ರದಾಯಿಕ ಛಾಯಾ ಗೊಂಬೆಯಾಟ</string>
-    <string name="play_duration">ಅವಧಿ: ~45 ನಿಮಿಷಗಳು</string>
+    <string name="play_duration">ಅವಧಿ</string>
+    <string name="play_duration_format">ಅವಧಿ: %1$s</string>
     <string name="camera_permission_denied">ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ</string>
     <string name="watch_history_video">ಇತಿಹಾಸದ ವಿಡಿಯೋ ವೀಕ್ಷಿಸಿ</string>
+    <string name="traditional_epics">ಸಾಂಪ್ರದಾಯಿಕ ಮಹಾಕಾವ್ಯಗಳು</string>
+    <string name="scene_format">ದೃಶ್ಯ %1$02d</string>
+    <string name="cultural_significance">ಸಾಂಸ್ಕೃತಿಕ ಪ್ರಾಮುಖ್ಯತೆ</string>
+    <string name="start_narration">ವಿವರಣೆ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="story_details">ಕಥೆಯ ವಿವರಗಳು</string>
+
+    <!-- Epics -->
+    <string name="epic_ramayana">ರಾಮಾಯಣ</string>
+    <string name="epic_ramayana_subtitle">ನೀತಿವಂತ ರಾಜಕುಮಾರನ ಪ್ರಯಾಣ</string>
+    <string name="epic_mahabharata">ಮಹಾಭಾರತ</string>
+    <string name="epic_mahabharata_subtitle">ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ - ಕುರುಕ್ಷೇತ್ರದ ಮಹಾಯುದ್ಧ</string>
+    <string name="epic_dashavatara">ದಶಾವತಾರ</string>
+    <string name="epic_dashavatara_subtitle">ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ - ವಿಷ್ಣುವಿನ ಹತ್ತು ಅವತಾರಗಳು</string>
+    <string name="duration_45m">45 ನಿಮಿಷಗಳು</string>
+    <string name="duration_60m">60 ನಿಮಿಷಗಳು</string>
+    <string name="duration_50m">50 ನಿಮಿಷಗಳು</string>
+
+    <!-- Scenes -->
+    <string name="scene_welcome_title">ಸ್ವಾಗತ</string>
+    <string name="scene_welcome_desc">ತೊಗಲು ಗೊಂಬೆಯಾಟದ ಮೂಲಕ ರಾಮಾಯಣದ ಕಥೆಗೆ ಸ್ವಾಗತ</string>
+    <string name="scene_welcome_story">ತೊಗಲು ಗೊಂಬೆಯಾಟವು ಕರ್ನಾಟಕದ ವಿಶಿಷ್ಟ ಛಾಯಾ ಗೊಂಬೆ ಸಂಪ್ರದಾಯವಾಗಿದೆ. ಗೊಂಬೆಗಳನ್ನು ಚರ್ಮದಿಂದ ತಯಾರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಬಿಳಿ ಪರದೆಯ ಮೇಲೆ ಮಾಂತ್ರಿಕ ನೆರಳುಗಳನ್ನು ಸೃಷ್ಟಿಸುತ್ತವೆ.</string>
+    <string name="scene_welcome_significance">ಈ ಕಲೆ ಆಧ್ಯಾತ್ಮಿಕ ಮತ್ತು ಭೌತಿಕ ಪ್ರಪಂಚದ ನಡುವಿನ ಸೇತುವೆಯಾಗಿದ್ದು, ಹಳೆಯ ಮಹಾಕಾವ್ಯಗಳನ್ನು ಗ್ರಾಮದ ಚೌಕಗಳಲ್ಲಿ ಜೀವಂತಗೊಳಿಸುತ್ತದೆ.</string>
+
+    <string name="scene_exile_title">ರಾಮನ ವನವಾಸ</string>
+    <string name="scene_exile_desc">ರಾಮ, ಸೀತೆ ಮತ್ತು ಲಕ್ಷ್ಮಣರು 14 ವರ್ಷಗಳ ವನವಾಸಕ್ಕೆ ಹೊರಟರು</string>
+    <string name="scene_exile_story">ತನ್ನ ತಂದೆ ಕೈಕೇಯಿಗೆ ನೀಡಿದ ಭರವಸೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು, ರಾಜಕುಮಾರ ರಾಮನು ಅಯೋಧ್ಯೆ ರಾಜ್ಯವನ್ನು ಬಿಡುತ್ತಾನೆ. ಅವನ ಜೊತೆಗೆ ಅವನ ನಿಷ್ಠಾವಂತ ಪತ್ನಿ ಸೀತೆ ಮತ್ತು ನಿಷ್ಠಾವಂತ ಸಹೋದರ ಲಕ್ಷ್ಮಣ ಇರುತ್ತಾರೆ.</string>
+    <string name="scene_exile_significance">ವನವಾಸವು ಧರ್ಮ ಮತ್ತು ಪಿತೃ ಭಕ್ತಿಗಾಗಿ ವೈಯಕ್ತಿಕ ಸುಖವನ್ನು ತ್ಯಾಗ ಮಾಡುವುದನ್ನು ಸಂಕೇತಿಸುತ್ತದೆ.</string>
+
+    <string name="scene_defeat_title">ಶೂರ್ಪನಖಿಯ ಪರಾಜಯ</string>
+    <string name="scene_defeat_desc">ಲಕ್ಷ್ಮಣನು ಶೂರ್ಪನಖಿಯನ್ನು ಅವಳ ಕೃತ್ಯಕ್ಕಾಗಿ ಶಿಕ್ಷಿಸುತ್ತಾನೆ</string>
+    <string name="scene_defeat_story">ರಾಕ್ಷಸಿ ಶೂರ್ಪನಖಿ ರಾಮ ಮತ್ತು ಲಕ್ಷ್ಮಣರನ್ನು ಪ್ರಲೋಭಿಸಲು ಪ್ರಯತ್ನಿಸುತ್ತಾಳೆ. ಅವಳು ಸೀತೆಯ ಮೇಲೆ ದಾಳಿ ಮಾಡಿದಾಗ, ಲಕ್ಷ್ಮಣನು ಅವಳ ಮೂಗು ಕತ್ತರಿಸುತ್ತಾನೆ, ಈ ಕೃತ್ಯವು ಮಹಾ ಸಂಘರ್ಷಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ.</string>
+    <string name="scene_defeat_significance">ಈ ದೃಶ್ಯವು ಅನಿಯಂತ್ರಿತ ಬಯಕೆಯ ಪರಿಣಾಮಗಳು ಮತ್ತು ಮುಗ್ಧರ ರಕ್ಷಣೆಯನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತದೆ.</string>
+
+    <string name="scene_deer_title">ಚಿನ್ನದ ಜಿಂಕೆ</string>
+    <string name="scene_deer_desc">ಮಾರೀಚನು ಚಿನ್ನದ ಜಿಂಕೆಯ ರೂಪದಲ್ಲಿ ರಾಮನನ್ನು ಸೆಳೆಯುತ್ತಾನೆ</string>
+    <string name="scene_deer_story">ರಾವಣನ ಮಾವ ಮಾರೀಚನು ರಾಮನನ್ನು ಆಶ್ರಮದಿಂದ ದೂರ ಸೆಳೆಯಲು ಸುಂದರವಾದ ಚಿನ್ನದ ಜಿಂಕೆಯ ರೂಪವನ್ನು ಪಡೆಯುತ್ತಾನೆ, ಇದರಿಂದ ಸೀತೆ ಅಸುರಕ್ಷಿತಳಾಗುತ್ತಾಳೆ.</string>
+    <string name="scene_deer_significance">ಚಿನ್ನದ ಜಿಂಕೆ ಭ್ರಮೆಯನ್ನು (ಮಾಯಾ) ಪ್ರತಿನಿಧಿಸುತ್ತದೆ ಮತ್ತು ಬಾಹ್ಯ ಸೌಂದರ್ಯವು ನಮ್ಮನ್ನು ನಿಜವಾದ ಮಾರ್ಗದಿಂದ ಹೇಗೆ ವಿಚಲಿತಗೊಳಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ.</string>
+
+    <string name="scene_abduction_title">ಸೀತಾ ಅಪಹರಣ</string>
+    <string name="scene_abduction_desc">ರಾವಣನು ಸೀತೆಯನ್ನು ಅಪಹರಿಸಿ ಲಂಕೆಗೆ ಕರೆದೊಯ್ಯುತ್ತಾನೆ</string>
+    <string name="scene_abduction_story">ರಾಮನ ಅನುಪಸ್ಥಿತಿಯಲ್ಲಿ, ರಾವಣನು ಸಾಧುವಿನ ವೇಷದಲ್ಲಿ ಬಂದು ಸೀತೆಯನ್ನು ಅಪಹರಿಸುತ್ತಾನೆ. ಪಕ್ಷಿರಾಜ ಜಟಾಯುವಿನ ಧೈರ್ಯಶಾಲಿ ಪ್ರತಿರೋಧದ ಹೊರತಾಗಿಯೂ, ರಾವಣನು ಅವಳನ್ನು ಲಂಕೆಗೆ ಕರೆದೊಯ್ಯುತ್ತಾನೆ.</string>
+    <string name="scene_abduction_significance">ಇದು ಮಹಾಕಾವ್ಯದ ಮಹತ್ವದ ತಿರುವು, ಒಳ್ಳೆಯದು ಮತ್ತು ಕೆಟ್ಟದ್ದರ ನಡುವಿನ ಅಂತಿಮ ಹೋರಾಟವನ್ನು ಎತ್ತಿ ತೋರಿಸುತ್ತದೆ.</string>
+
+    <string name="scene_search_title">ಸೀತೆಯ ಹುಡುಕಾಟ</string>
+    <string name="scene_search_desc">ಹನುಮಂತ ಮತ್ತು ವಾನರ ಸೇನೆ ಹುಡುಕಾಟ ಪ್ರಾರಂಭಿಸುತ್ತಾರೆ</string>
+    <string name="scene_search_story">ರಾಮ ಸುಗ್ರೀವ ಮತ್ತು ಹನುಮಂತನನ್ನು ಭೇಟಿಯಾಗುತ್ತಾನೆ, ವಾನರ ಸೇನೆಯೊಂದಿಗೆ ಮೈತ್ರಿ ಮಾಡಿಕೊಳ್ಳುತ್ತಾನೆ. ಹನುಮಂತನು ಲಂಕೆಯಲ್ಲಿ ಸೀತೆಯನ್ನು ಹುಡುಕಲು ಸಾಗರದ ಮೇಲೆ ಹಾರುತ್ತಾನೆ.</string>
+    <string name="scene_search_significance">ಹನುಮಂತನ ಹುಡುಕಾಟವು ಅಚಲವಾದ ಭಕ್ತಿ ಮತ್ತು ನಿಸ್ವಾರ್ಥ ಸೇವೆಯಲ್ಲಿ ಕಂಡುಬರುವ ಬಲವನ್ನು ಸಂಕೇತಿಸುತ್ತದೆ.</string>
+
+    <string name="scene_bridge_title">ಸೇತುವೆ ನಿರ್ಮಾಣ</string>
+    <string name="scene_bridge_desc">ವಾನರ ಸೇನೆಯು ಸಮುದ್ರದ ಮೇಲೆ ಸೇತುವೆಯನ್ನು ನಿರ್ಮಿಸುತ್ತದೆ</string>
+    <string name="scene_bridge_story">ವಾನರ ಸೇನೆಯು ಲಂಕೆಯನ್ನು ತಲುಪಲು ಸಮುದ್ರದ ಮೇಲೆ ರಾಮಸೇತುವನ್ನು ನಿರ್ಮಿಸುತ್ತದೆ. ಸಣ್ಣ ಮತ್ತು ದೊಡ್ಡ ಪ್ರತಿಯೊಂದು ಜೀವಿಯೂ ಈ ಬೃಹತ್ ಕಾರ್ಯಕ್ಕೆ ಕೊಡುಗೆ ನೀಡುತ್ತದೆ.</string>
+    <string name="scene_bridge_significance">ಸೇತುವೆಯು ಏಕತೆ, ದೃಢನಿಶ್ಚಯ ಮತ್ತು ಧರ್ಮಕ್ಕಾಗಿ ಒಟ್ಟಾಗಿ ಕೆಲಸ ಮಾಡುವಾಗ ಯಾವುದೇ ಕೆಲಸ ಅಸಾಧ್ಯವಲ್ಲ ಎಂಬ ಕಲ್ಪನೆಯನ್ನು ಸಂಕೇತಿಸುತ್ತದೆ.</string>
+
+    <string name="scene_battle_title">ಅಂತಿಮ ಯುದ್ಧ</string>
+    <string name="scene_battle_desc">ರಾಮ ಮತ್ತು ರಾವಣರ ನಡುವಿನ ಮಹಾ ಅಂತಿಮ ಯುದ್ಧ</string>
+    <string name="scene_battle_story">ಬೃಹತ್ ಯುದ್ಧವು ರಾಮನು ರಾವಣನನ್ನು ಸೋಲಿಸುವುದರೊಂದಿಗೆ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ. ರಾವಣನ 10 ತಲೆಗಳು ರಾಮನ ಜ್ಞಾನದ ಬಾಣದಿಂದ ಜಯಿಸಿದ 10 ದುರ್ಗುಣಗಳನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತವೆ.</string>
+    <string name="scene_battle_significance">ರಾಮನ ವಿಜಯವು ಕತ್ತಲೆಯ ಮೇಲೆ ಬೆಳಕಿನ ವಿಜಯ ಮತ್ತು ಸುಳ್ಳಿನ ಮೇಲೆ ಸತ್ಯದ ವಿಜಯವಾಗಿದೆ.</string>
+
+    <!-- Puppets Data -->
+    <string name="puppet_rama_name">ರಾಮ</string>
+    <string name="puppet_rama_role">ನಾಯಕ - ವಿಷ್ಣುವಿನ ಏಳನೇ ಅವತಾರ</string>
+    <string name="puppet_rama_desc">ಅಯೋಧ್ಯೆಯ ರಾಜಕುಮಾರ, ಧರ್ಮ ಮತ್ತು ಸತ್ಯಕ್ಕೆ ಅಚಲವಾದ ಬದ್ಧತೆಗೆ ಹೆಸರುವಾಸಿ.</string>
+    <string name="puppet_rama_symb">ರಾಮನು ಪರಿಪೂರ್ಣ ಮಾನವನನ್ನು (ಮರ್ಯಾದಾ ಪುರುಷೋತ್ತಮ) ಮತ್ತು ಧರ್ಮದ ವಿಜಯವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾನೆ.</string>
+    <string name="puppet_rama_detail">ರಾಮ ರಾಮಾಯಣದ ಕೇಂದ್ರ ವ್ಯಕ್ತಿ. ಅವನನ್ನು ಛಾಯಾ ಗೊಂಬೆಗಳಲ್ಲಿ ಬಿಲ್ಲು ಮತ್ತು ಬಾಣದೊಂದಿಗೆ ಚಿತ್ರಿಸಲಾಗುತ್ತದೆ, ಹೆಚ್ಚಾಗಿ ಹಸಿರು ಅಥವಾ ನೀಲಿ ಬಣ್ಣದಲ್ಲಿ. ಅವನ ಪಾತ್ರವು ಧರ್ಮದ ಪರಿಕಲ್ಪನೆಯನ್ನು ಉದಾಹರಿಸುತ್ತದೆ. ಅವನು ಒಬ್ಬ ನಿಷ್ಠಾವಂತ ಮಗ, ಪ್ರೀತಿಯ ಪತಿ ಮತ್ತು ನೀತಿವಂತ ರಾಜ. ವನವಾಸ ಮತ್ತು ರಾವಣನ ವಿರುದ್ಧದ ಯುದ್ಧದ ಮೂಲಕ ಅವನ ಪ್ರಯಾಣವು ಲಕ್ಷಾಂತರ ಜನರಿಗೆ ನೈತಿಕ ಮಾರ್ಗದರ್ಶಿಯಾಗಿದೆ.</string>
+
+    <string name="puppet_sita_name">ಸೀತೆ</string>
+    <string name="puppet_sita_role">ರಾಮನ ಪತ್ನಿ - ಲಕ್ಷ್ಮಿಯ ಅವತಾರ</string>
+    <string name="puppet_sita_desc">ಜನಕಪುರದ ರಾಜಕುಮಾರಿ, ಭೂಮಿಯ ಮಗಳು, ಮತ್ತು ಭಕ್ತಿ ಮತ್ತು ಶಕ್ತಿಯ ಸಂಕೇತ.</string>
+    <string name="puppet_sita_symb">ಸೀತೆಯು ಪವಿತ್ರತೆ, ತ್ಯಾಗ ಮತ್ತು ಸ್ತ್ರೀ ಚೈತನ್ಯದ ಮೂಕ ಶಕ್ತಿಯನ್ನು ಸಂಕೇತಿಸುತ್ತಾಳೆ.</string>
+    <string name="puppet_sita_detail">ಸೀತೆ ರಾಮಾಯಣದ ನಾಯಕಿ. ಭೂಮಿಯಿಂದ ಜನಿಸಿದ ಅವಳು ತನ್ನ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾಗಿದ್ದಾಳೆ. ವನವಾಸದಲ್ಲಿ ರಾಮನನ್ನು ಹಿಂಬಾಲಿಸುವ ಅವಳ ನಿರ್ಧಾರವು ಅವಳ ಆಳವಾದ ಭಕ್ತಿಯನ್ನು ತೋರಿಸುತ್ತದೆ. ಲಂಕೆಯ ಸೆರೆಯಲ್ಲಿದ್ದಾಗಲೂ ಅವಳು ಅಚಲವಾಗಿರುತ್ತಾಳೆ ಮತ್ತು ರಾವಣನ ಬೆದರಿಕೆಗಳಿಗೆ ಬಗ್ಗಲು ನಿರಾಕರಿಸುತ್ತಾಳೆ. ಛಾಯಾ ಚಿತ್ರಮಂದಿರದಲ್ಲಿ, ಅವಳ ಗೊಂಬೆಯು ರಾಮನ ಗೊಂಬೆಗಿಂತ ಚಿಕ್ಕದಾಗಿರುತ್ತದೆ ಆದರೆ ಅವಳ ರಾಜಮನೆತನದ ಮತ್ತು ದೈವಿಕ ಸ್ವಭಾವವನ್ನು ತೋರಿಸಲು ಸಂಕೀರ್ಣವಾಗಿ ಕೆತ್ತಲಾಗಿದೆ.</string>
+
+    <string name="puppet_ravana_name">ರಾವಣ</string>
+    <string name="puppet_ravana_role">ಪ್ರತಿನಾಯಕ - ಲಂಕೆಯ ರಾಜ</string>
+    <string name="puppet_ravana_desc">ಅದ್ಭುತ ವಿದ್ವಾಂಸ ಮತ್ತು ಶಿವನ ಭಕ್ತ, ಅವನ ಅಹಂಕಾರವು ಅವನ ಅವನತಿಗೆ ಕಾರಣವಾಯಿತು.</string>
+    <string name="puppet_ravana_symb">ರಾವಣನ ಹತ್ತು ತಲೆಗಳು ಅವನ ಅಪಾರ ಜ್ಞಾನವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತವೆ ಆದರೆ ಮಾನವನು ಜಯಿಸಬೇಕಾದ ಹತ್ತು ದುರ್ಗುಣಗಳನ್ನು ಕೂಡ ಪ್ರತಿನಿಧಿಸುತ್ತವೆ.</string>
+    <string name="puppet_ravana_detail">ರಾವಣ ಹಿಂದೂ ಪುರಾಣದ ಅತ್ಯಂತ ಸಂಕೀರ್ಣ ಪಾತ್ರಗಳಲ್ಲಿ ಒಬ್ಬ. ಅವನು ವೇದಗಳಲ್ಲಿ ಪ್ರವೀಣ ಮತ್ತು ಶ್ರೇಷ್ಠ ಸಂಗೀತಗಾರನಾಗಿದ್ದನು, ಆದರೆ ಅವನ ಅಹಂಕಾರ ಮತ್ತು ಸೀತೆಯ ಅಪಹರಣವು ಅವನ ನಾಶಕ್ಕೆ ಕಾರಣವಾಯಿತು. ಛಾಯಾ ಗೊಂಬೆಗಳಲ್ಲಿ, ಅವನು ಹತ್ತು ತಲೆಗಳು ಮತ್ತು ಇಪ್ಪತ್ತು ಕೈಗಳೊಂದಿಗೆ ಅತ್ಯಂತ ಪ್ರಭಾವಶಾಲಿ ವ್ಯಕ್ತಿಯಾಗಿದ್ದು, ಅವನ ಮಹಾನ್ ಶಕ್ತಿಯನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾನೆ. ರಾಮನಿಂದ ಅವನ ಸೋಲು ಅತ್ಯಂತ ಶಕ್ತಿಶಾಲಿ ಜ್ಞಾನವೂ ಚಾರಿತ್ರ್ಯ ಮತ್ತು ನಮ್ರತೆ ಇಲ್ಲದೆ ನಿಷ್ಪ್ರಯೋಜಕ ಎಂದು ಸೂಚಿಸುತ್ತದೆ.</string>
+
+    <string name="puppet_hanuman_name">ಹನುಮಂತ</string>
+    <string name="puppet_hanuman_role">ಭಕ್ತ - ಮಾರುತಿ</string>
+    <string name="puppet_hanuman_desc">ಶಿವನ ಅವತಾರ ಮತ್ತು ರಾಮನ ಅತ್ಯಂತ ನಿಷ್ಠಾವಂತ ಭಕ್ತ.</string>
+    <string name="puppet_hanuman_symb">ಹನುಮಂತನು ದೈಹಿಕ ಶಕ್ತಿ, ಮಾನಸಿಕ ತೀಕ್ಷ್ಣತೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಭಕ್ತಿಯ ಸಂಯೋಜನೆಯನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾನೆ.</string>
+    <string name="puppet_hanuman_detail">ಹನುಮಂತನು ರಾಮಾಯಣದಲ್ಲಿ ಅಂತಿಮ ಸೇತುವೆ ನಿರ್ಮಾಣಕಾರ. ಅವನು ಲಂಕೆಯಲ್ಲಿ ಸೀತೆಯನ್ನು ಕಂಡುಕೊಳ್ಳುತ್ತಾನೆ ಮತ್ತು ಯುದ್ಧದಲ್ಲಿ ನಿರ್ಣಾಯಕ ಪಾತ್ರವಹಿಸುತ್ತಾನೆ. ಅವನು ಚಿರಂಜೀವಿ ಮತ್ತು ರಾಮನ ಹೆಸರು ಜಪಿಸುವಲ್ಲೆಲ್ಲಾ ಇರುತ್ತಾನೆ ಎಂದು ಹೇಳಲಾಗುತ್ತದೆ. ಅವನ ಗೊಂಬೆಯು ಕ್ರಿಯಾತ್ಮಕವಾಗಿದ್ದು, ಅವನು ಜಿಗಿಯುವ ಭಂಗಿಯಲ್ಲಿ ಅಥವಾ ಸಂಜೀವಿನಿ ಪರ್ವತವನ್ನು ಹೊತ್ತಿರುವಂತೆ ತೋರಿಸುತ್ತದೆ. ಅವನು ನಿಸ್ವಾರ್ಥ ಸೇವೆಯ ಶಕ್ತಿಯನ್ನು ಮತ್ತು ನಂಬಿಕೆಯ ಮೂಲಕ ಯಾವುದನ್ನಾದರೂ ಸಾಧಿಸಬಹುದು ಎಂದು ಕಲಿಸುತ್ತಾನೆ.</string>
+
+    <string name="puppet_lakshmana_name">ಲಕ್ಷ್ಮಣ</string>
+    <string name="puppet_lakshmana_role">ರಾಮನ ಸಹೋದರ - ನಿಷ್ಠಾವಂತ ಸಂಗಾತಿ</string>
+    <string name="puppet_lakshmana_desc">ರಾಮನ ಕಿರಿಯ ಸಹೋದರ, ಅವನ ತೀಕ್ಷ್ಣ ಸ್ವಭಾವ ಮತ್ತು ಸಂಪೂರ್ಣ ನಿಷ್ಠೆಗೆ ಹೆಸರುವಾಸಿ.</string>
+    <string name="puppet_lakshmana_symb">ಲಕ್ಷ್ಮಣನು ಸೇವೆಯ ಮನೋಭಾವ ಮತ್ತು ಕುಟುಂಬ ಬಂಧಗಳ ರಕ್ಷಣಾತ್ಮಕ ಸ್ವಭಾವವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾನೆ.</string>
+    <string name="puppet_lakshmana_detail">ಲಕ್ಷ್ಮಣನು ತನ್ನ ಪತ್ನಿ ಊರ್ಮಿಳೆಯನ್ನು ಅಗಲಿ 14 ವರ್ಷಗಳ ಕಾಲ ತನ್ನ ಸಹೋದರನೊಂದಿಗೆ ವನವಾಸಕ್ಕೆ ಹೋಗಲು ನಿರ್ಧರಿಸಿದನು. ರಾಮ ಮತ್ತು ಸೀತೆಯನ್ನು ರಕ್ಷಿಸಲು ಅವನು ಇಡೀ ಅವಧಿಯಲ್ಲಿ ನಿದ್ರಿಸದೆ ಎಚ್ಚರವಾಗಿದ್ದನು. ಅವನ ಪಾತ್ರವು ನಿಜವಾದ ನಿಷ್ಠೆಗೆ ಅಪಾರ ತ್ಯಾಗ ಬೇಕು ಎಂದು ತೋರಿಸುತ್ತದೆ. ಛಾಯಾ ಚಿತ್ರಮಂದಿರದಲ್ಲಿ, ಅವನನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ರಾಮನಂತೆಯೇ ಚಿತ್ರಿಸಲಾಗುತ್ತದೆ ಆದರೆ ಹೆಚ್ಚಾಗಿ ಸ್ವಲ್ಪ ವಿಭಿನ್ನ ಬಣ್ಣದ ಬಟ್ಟೆ ಅಥವಾ ಸಣ್ಣ ಕೌಶಲ್ಯದೊಂದಿಗೆ ತೋರಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <string name="puppet_jatayu_name">ಜಟಾಯು</string>
+    <string name="puppet_jatayu_role">ದೈವಿಕ ಪಕ್ಷಿ - ಹುತಾತ್ಮ</string>
+    <string name="puppet_jatayu_desc">ಸೀತೆಯನ್ನು ಅಪಹರಣದಿಂದ ರಕ್ಷಿಸಲು ರಾವಣನೊಂದಿಗೆ ಹೋರಾಡಿದ ಪಕ್ಷಿರಾಜ.</string>
+    <string name="puppet_jatayu_symb">ಜಟಾಯು ಗೆಲುವು ಅಸಾಧ್ಯವೆಂದು ತೋರಿದಾಗಲೂ ದುಷ್ಟರ ವಿರುದ್ಧ ನಿಲ್ಲುವ ಧೈರ್ಯವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾನೆ.</string>
+    <string name="puppet_jatayu_detail">ರಾವಣ ಸೀತೆಯನ್ನು ಕರೆದೊಯ್ಯುವಾಗ, ಜಟಾಯು ಒಬ್ಬನೇ ಅವನನ್ನು ತಡೆಯಲು ಪ್ರಯತ್ನಿಸಿದನು. ಅವನು ವಯಸ್ಸಾದವನಾಗಿದ್ದರೂ ಮತ್ತು ರಾವಣನು ಬಲಶಾಲಿಯಾಗಿದ್ದರೂ, ಅವನ ರೆಕ್ಕೆಗಳನ್ನು ಕತ್ತರಿಸುವವರೆಗೆ ಅವನು ಹೋರಾಡಿದನು. ಸೀತೆಯನ್ನು ಯಾವ ದಿಕ್ಕಿನಲ್ಲಿ ಕರೆದೊಯ್ಯಲಾಯಿತು ಎಂದು ರಾಮನಿಗೆ ತಿಳಿಸುವವರೆಗೆ ಅವನು ಬದುಕಿದ್ದನು. ಅವನ ತ್ಯಾಗವನ್ನು ಮಹಾಕಾವ್ಯದ ಅತ್ಯುನ್ನತ ಧರ್ಮಗಳಲ್ಲಿ ಒಂದು ಎಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ. ಅವನ ಗೊಂಬೆಯು ಚಲಿಸಬಲ್ಲ ರೆಕ್ಕೆಗಳನ್ನು ಹೊಂದಿರುವ ದೊಡ್ಡ, ಭವ್ಯವಾದ ಹಕ್ಕಿಯಾಗಿದೆ.</string>
+
+    <string name="puppet_sugriva_name">ಸುಗ್ರೀವ</string>
+    <string name="puppet_sugriva_role">ವಾನರ ರಾಜ - ರಾಮನ ಮಿತ್ರ</string>
+    <string name="puppet_sugriva_desc">ರಾಮನ ಸಹಾಯದಿಂದ ತನ್ನ ಸಿಂಹಾಸನವನ್ನು ಮರಳಿ ಪಡೆದ ವಾನರ ರಾಜ.</string>
+    <string name="puppet_sugriva_symb">ಸುಗ್ರೀವನು ಸ್ನೇಹದ ಪ್ರಾಮುಖ್ಯತೆ ಮತ್ತು ನ್ಯಾಯದ ಮರುಸ್ಥಾಪನೆಯನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾನೆ.</string>
+    <string name="puppet_sugriva_detail">ಸುಗ್ರೀವ ಮತ್ತು ರಾಮ ಪರಸ್ಪರ ಸಹಾಯದ ಆಧಾರದ ಮೇಲೆ ಮೈತ್ರಿ ಮಾಡಿಕೊಂಡರು. ರಾಮನು ಸುಗ್ರೀವನಿಗೆ ಅವನ ಸಹೋದರ ವಾಲಿಯನ್ನು ಸೋಲಿಸಲು ಸಹಾಯ ಮಾಡಿದನು, ಮತ್ತು ಬದಲಿಗೆ, ಸುಗ್ರೀವನು ಇಡೀ ವಾನರ ಸೈನ್ಯವನ್ನು ರಾಮನ ಸೇವೆಗೆ ನೀಡಿದನು. ಅವನ ಕಥೆಯು ಒಬ್ಬ ರಾಜನೂ ಸಹ ತನ್ನ ಸ್ಥಾನದಿಂದ ಕುಸಿಯಬಹುದು ಮತ್ತು ಸರಿಯಾದ ಕಂಪನಿಯ ಮೂಲಕ ಮತ್ತೆ ಏರಬಹುದು ಎಂದು ತೋರಿಸುತ್ತದೆ. ಅವನ ಗೊಂಬೆಯು ಕಿರೀಟ ಮತ್ತು ರಾಜ ಆಭರಣಗಳನ್ನು ಹೊಂದಿರುವ ರಾಜವಂಶದ ವಾನರ ವ್ಯಕ್ತಿಯಾಗಿದೆ.</string>
+
+    <string name="puppet_vibhishana_name">ವಿಭೀಷಣ</string>
+    <string name="puppet_vibhishana_role">ನೀತಿವಂತ ರಾಕ್ಷಸ - ರಾವಣನ ಸಹೋದರ</string>
+    <string name="puppet_vibhishana_desc">ಧರ್ಮಕ್ಕಾಗಿ ರಾಮನನ್ನು ಸೇರಲು ನಿರ್ಧರಿಸಿದ ರಾವಣನ ಸಹೋದರ.</string>
+    <string name="puppet_vibhishana_symb">ವಿಭೀಷಣನು ನೀತಿವಂತಿಕೆಯು ಕುಟುಂಬ ಮತ್ತು ಜನ್ಮವನ್ನು ಮೀರುತ್ತದೆ ಎಂಬ ಕಲ್ಪನೆಯನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾನೆ.</string>
+    <string name="puppet_vibhishana_detail">ವಿಭೀಷಣ ಸೀತೆಯನ್ನು ಹಿಂದಿರುಗಿಸುವಂತೆ ರಾವಣನಿಗೆ ಪದೇ ಪದೇ ಸಲಹೆ ನೀಡಿದನು. ರಾವಣನು ಅವನನ್ನು ಅವಮಾನಿಸಿ ಹೊರಹಾಕಿದಾಗ, ಅವನು ರಾಮನ ಆಶ್ರಯ ಪಡೆದನು. ಅವನು ರಾಮನಿಗೆ ಯುದ್ಧ ಗೆಲ್ಲಲು ಸಹಾಯ ಮಾಡಿದ ನಿರ್ಣಾಯಕ ಮಾಹಿತಿಯನ್ನು ನೀಡಿದನು. ನಂತರ ಅವನನ್ನು ಲಂಕೆಯ ರಾಜನನ್ನಾಗಿ ಪಟ್ಟಾಭಿಷೇಕ ಮಾಡಲಾಯಿತು. ಅವನ ಪಾತ್ರವು ಒಬ್ಬರ ಕಾರ್ಯಗಳು ಮತ್ತು ಆಯ್ಕೆಗಳು ಅವರನ್ನು ವ್ಯಾಖ್ಯಾನಿಸುತ್ತವೆ, ಅವರ ಕೌಟುಂಬಿಕ ಹಿನ್ನೆಲೆಯಲ್ಲ ಎಂದು ನೆನಪಿಸುತ್ತದೆ. ಅವನ ಗೊಂಬೆಯನ್ನು ಹೆಚ್ಚಾಗಿ ಧ್ಯಾನದ ಅಥವಾ ವಿನಮ್ರ ಭಂಗಿಯಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ.</string>
+
+    <string name="puppet_kumbhakarna_name">ಕುಂಭಕರ್ಣ</string>
+    <string name="puppet_kumbhakarna_role">ಬೃಹತ್ ಸಹೋದರ - ನಿದ್ರಿಸುವ ಯೋಧ</string>
+    <string name="puppet_kumbhakarna_desc">ರಾವಣನ ದೈತ್ಯ ಸಹೋದರ, ಒಂದು ಬಾರಿಗೆ ಆರು ತಿಂಗಳ ಕಾಲ ನಿದ್ರಿಸುತ್ತಿದ್ದನು.</string>
+    <string name="puppet_kumbhakarna_symb">ಕುಂಭಕರ್ಣನು ವ್ಯರ್ಥವಾದ ಸಾಮರ್ಥ್ಯವನ್ನು ಮತ್ತು ನಿಷ್ಠೆ ಮತ್ತು ನೈತಿಕತೆಯ ನಡುವಿನ ದುರಂತ ಸಂಘರ್ಷವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾನೆ.</string>
+    <string name="puppet_kumbhakarna_detail">ರಾವಣ ತಪ್ಪು ಮಾಡುತ್ತಿದ್ದಾನೆ ಎಂದು ಕುಂಭಕರ್ಣನಿಗೆ ತಿಳಿದಿತ್ತು, ಆದರೂ ಅವನು ನಿಷ್ಠೆಯಿಂದ ತನ್ನ ಸಹೋದರನಿಗಾಗಿ ಹೋರಾಡಲು ನಿರ್ಧರಿಸಿದನು. ಅವನು ಅಪಾರ ಬಲದ ದೈತ್ಯನಾಗಿದ್ದನು. ಛಾಯಾ ಚಿತ್ರಮಂದಿರದಲ್ಲಿ, ಅವನ ಗೊಂಬೆಯು ಬೃಹತ್ ಆಗಿದ್ದು, ಇದನ್ನು ನಿರ್ವಹಿಸಲು ಹೆಚ್ಚಾಗಿ ಇಬ್ಬರು ಗೊಂಬೆ ಆಡಿಸುವವರು ಬೇಕಾಗುತ್ತಾರೆ. ಅವನ ಪಾತ್ರವು ದುರಂತವಾಗಿದೆ ಏಕೆಂದರೆ ಅವನು ತಪ್ಪು ಎಂದು ತಿಳಿದಿರುವ ಹಾದಿಯನ್ನು ಅನುಸರಿಸುತ್ತಾನೆ, ಇದು ನೈತಿಕ ತರ್ಕಕ್ಕಿಂತ ಕುರುಡು ನಿಷ್ಠೆಯ ಅಪಾಯವನ್ನು ತೋರಿಸುತ್ತದೆ.</string>
+
+    <string name="puppet_surpanakha_name">ಶೂರ್ಪನಖಿ</string>
+    <string name="puppet_surpanakha_role">ಪ್ರಚೋದಕ - ರಾವಣನ ತಂಗಿ</string>
+    <string name="puppet_surpanakha_desc">ಬಯಕೆ ಮತ್ತು ನಂತರದ ತಿರಸ್ಕಾರವು ಯುದ್ಧಕ್ಕೆ ಕಾರಣವಾದ ರಾಕ್ಷಸಿ.</string>
+    <string name="puppet_surpanakha_symb">ಶೂರ್ಪನಖಿ ಅನಿಯಂತ್ರಿತ ಅಹಂಕಾರ ಮತ್ತು ಗೀಳಿನ ವಿನಾಶಕಾರಿ ಸ್ವಭಾವವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತಾಳೆ.</string>
+    <string name="puppet_surpanakha_detail">ರಾಮ ಮತ್ತು ಲಕ್ಷ್ಮಣರಿಂದ ತಿರಸ್ಕರಿಸಲ್ಪಟ್ಟ ನಂತರ ಸೀತೆಯ ಸೌಂದರ್ಯದ ಬಗ್ಗೆ ರಾವಣನಿಗೆ ತಿಳಿಸಿದವಳು ಶೂರ್ಪನಖಿ. ಅವಳ ಕಾರ್ಯಗಳು ಸೇಡಿನ ಬಯಕೆಯಿಂದ ಪ್ರೇರಿತವಾಗಿದ್ದವು. ಛಾಯಾ ಚಿತ್ರಮಂದಿರದಲ್ಲಿ, ಅವಳನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಎರಡು ರೂಪಗಳಲ್ಲಿ ಚಿತ್ರಿಸಲಾಗುತ್ತದೆ: ಸುಂದರವಾದ ಸ್ತ್ರೀ ಮತ್ತು ಅವಳ ಮೂಲ ರಾಕ್ಷಸ ರೂಪ. ಮಹಾಕಾವ್ಯದ ಮುಖ್ಯ ಸಂಘರ್ಷಕ್ಕೆ ಅವಳು ಪ್ರೇರಕಶಕ್ತಿಯಾಗಿದ್ದರಿಂದ ಅವಳ ಪಾತ್ರವು ಕಥೆಗೆ ಅವಶ್ಯಕವಾಗಿದೆ.</string>
+
+    <!-- Artists -->
+    <string name="artist_gunduraju_name">ಗುಂಡುರಾಜು</string>
+    <string name="artist_gunduraju_specialty">ಮಾಸ್ಟರ್ ಪಪಿಟ್ ಕಾರ್ವರ್</string>
+    <string name="artist_gunduraju_location">ಹಾಸನ, ಕರ್ನಾಟಕ</string>
+
+    <string name="artist_hanumanthappa_name">ಹನುಮಂತಪ್ಪ</string>
+    <string name="artist_hanumanthappa_specialty">ಸಾಂಪ್ರದಾಯಿಕ ಕಥೆಗಾರ</string>
+    <string name="artist_hanumanthappa_location">ಬಳ್ಳಾರಿ, ಕರ್ನಾಟಕ</string>
+
+    <string name="artist_lakshmanrao_name">ಲಕ್ಷ್ಮಣ ರಾವ್</string>
+    <string name="artist_lakshmanrao_specialty">ಚರ್ಮದ ಕುಶಲಕರ್ಮಿ</string>
+    <string name="artist_lakshmanrao_location">ತುಮಕೂರು, ಕರ್ನಾಟಕ</string>
+
+    <string name="artist_rameshbhat_name">ರಮೇಶ್ ಭಟ್</string>
+    <string name="artist_rameshbhat_specialty">ಸ್ಟೇಜ್ ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಲೀಡ್</string>
+    <string name="artist_rameshbhat_location">ಶಿವಮೊಗ್ಗ, ಕರ್ನಾಟಕ</string>
+
 </resources>

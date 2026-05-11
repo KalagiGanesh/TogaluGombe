@@ -54,6 +54,7 @@ dependencies {
     implementation(libs.photoview)
     implementation(libs.media3.exoplayer)
     implementation(libs.media3.ui)
+    implementation(libs.lottie)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

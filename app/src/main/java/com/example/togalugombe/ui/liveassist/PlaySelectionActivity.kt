@@ -4,6 +4,7 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.togalugombe.adapter.PlayAdapter
+import com.example.togalugombe.data.SampleData
 import com.example.togalugombe.databinding.ActivityPlaySelectionBinding
 import com.example.togalugombe.ui.BaseActivity
 
@@ -24,15 +25,11 @@ class PlaySelectionActivity : BaseActivity() {
             toggleLanguage()
         }
 
-        val plays = listOf("Ramayana", "Mahabharata (Coming Soon)", "Dashavatara (Coming Soon)")
-        
         binding.rvPlays.layoutManager = LinearLayoutManager(this)
-        binding.rvPlays.adapter = PlayAdapter(plays) { play ->
-            if (play == "Ramayana") {
-                val intent = Intent(this, LiveAssistActivity::class.java)
-                intent.putExtra("PLAY_NAME", play)
-                startActivity(intent)
-            }
+        binding.rvPlays.adapter = PlayAdapter(SampleData.epics) { epic ->
+            val intent = Intent(this, LiveAssistActivity::class.java)
+            intent.putExtra("PLAY_NAME", getString(epic.titleResId))
+            startActivity(intent)
         }
     }
 }

@@ -3,9 +3,10 @@ package com.example.togalugombe.model
 import java.io.Serializable
 
 data class Puppet(
-    val name: String,
-    val role: String,
-    val description: String,
-    val symbolism: String,
-    val imageResId: Int   // ✅ changed
+    val nameResId: Int,
+    val roleResId: Int,
+    val descriptionResId: Int,
+    val symbolismResId: Int,
+    val detailedExplanationResId: Int,
+    val imageResId: Int
 ) : Serializable

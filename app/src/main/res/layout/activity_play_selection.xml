@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_dark">
+    android:background="@color/bg_primary">
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar"
@@ -14,24 +14,37 @@
         app:title="@string/select_play"
         app:titleTextColor="@color/accent_gold" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btnLanguage"
         style="@style/Widget.Material3.Button.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/switch_language"
+        android:text="@string/lang_toggle"
         android:textColor="@color/accent_gold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSelectPlayHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/traditional_epics"
+        android:textAppearance="@style/TextAppearance.TogaluGombe.TitleMedium"
+        android:textColor="@color/accent_gold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvPlays"
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:padding="16dp"
+        android:clipToPadding="false"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+        app:layout_constraintTop_toBottomOf="@id/tvSelectPlayHeader" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

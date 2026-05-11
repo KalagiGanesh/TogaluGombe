@@ -3,106 +3,161 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_dark">
+    android:background="@color/bg_primary">
+
+    <FrameLayout
+        android:id="@+id/cameraContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/black">
+
+        <!-- Mock Camera Preview -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/history_puppet"
+            android:alpha="0.3"
+            android:contentDescription="@string/puppet_scan" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_scan_overlay" />
+    </FrameLayout>
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/transparent"
         app:layout_constraintTop_toTopOf="parent"
         app:navigationIcon="@drawable/ic_back"
-        app:title="@string/scan_puppet"
+        app:title="@string/puppet_scan"
         app:titleTextColor="@color/accent_gold" />
 
-    <Button
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btnLanguage"
         style="@style/Widget.Material3.Button.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/switch_language"
+        android:text="@string/lang_toggle"
         android:textColor="@color/accent_gold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <FrameLayout
-        android:id="@+id/cameraMock"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:background="#33FFFFFF"
-        app:layout_constraintBottom_toTopOf="@id/btnScan"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/toolbar">
+    <!-- Scanning Frame with Corners -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/scanningOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="60dp">
+
+        <View
+            android:id="@+id/viewScannerFrame"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
         <ImageView
-            android:layout_width="100dp"
-            android:layout_height="100dp"
-            android:layout_gravity="center"
-            android:src="@android:drawable/ic_menu_camera"
-            app:tint="@color/accent_gold" />
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/bg_scanner_corner"
+            app:layout_constraintStart_toStartOf="@id/viewScannerFrame"
+            app:layout_constraintTop_toTopOf="@id/viewScannerFrame" />
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/bg_scanner_corner"
+            android:rotation="90"
+            app:layout_constraintEnd_toEndOf="@id/viewScannerFrame"
+            app:layout_constraintTop_toTopOf="@id/viewScannerFrame" />
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/bg_scanner_corner"
+            android:rotation="270"
+            app:layout_constraintStart_toStartOf="@id/viewScannerFrame"
+            app:layout_constraintBottom_toBottomOf="@id/viewScannerFrame" />
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/bg_scanner_corner"
+            android:rotation="180"
+            app:layout_constraintEnd_toEndOf="@id/viewScannerFrame"
+            app:layout_constraintBottom_toBottomOf="@id/viewScannerFrame" />
 
         <View
             android:id="@+id/scanLine"
             android:layout_width="match_parent"
             android:layout_height="2dp"
             android:background="@color/accent_gold"
-            android:visibility="gone" />
-    </FrameLayout>
+            android:alpha="0.8"
+            android:visibility="invisible"
+            app:layout_constraintTop_toTopOf="@id/viewScannerFrame" />
 
-    <Button
-        android:id="@+id/btnScan"
-        style="@style/GoldButton"
-        android:layout_width="match_parent"
-        android:layout_height="60dp"
-        android:layout_margin="24dp"
-        android:text="@string/scan_puppet"
-        app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
-    <androidx.cardview.widget.CardView
+    <com.google.android.material.card.MaterialCardView
         android:id="@+id/resultCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="24dp"
         android:visibility="gone"
-        app:cardBackgroundColor="@color/background_dark"
-        app:cardCornerRadius="12dp"
-        app:layout_constraintBottom_toTopOf="@id/btnScan"
-        app:layout_constraintTop_toBottomOf="@id/toolbar"
-        app:strokeColor="@color/accent_gold"
-        app:strokeWidth="1dp">
+        style="@style/PremiumCard"
+        app:cardElevation="8dp"
+        app:layout_constraintBottom_toTopOf="@id/btnScan">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="24dp">
+            android:padding="24dp"
+            android:background="@drawable/spotlight_effect">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/scan_result_title"
+                android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
                 android:textColor="@color/accent_gold"
-                android:textSize="20sp"
-                android:textStyle="bold" />
+                android:letterSpacing="0.1" />
 
             <TextView
                 android:id="@+id/tvScanResultName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:textColor="@color/white"
-                android:textSize="18sp"
-                android:textStyle="bold" />
+                android:layout_marginTop="8dp"
+                android:text="Ravana"
+                android:textAppearance="@style/TextAppearance.TogaluGombe.HeadlineLarge"
+                android:textSize="24sp" />
 
             <TextView
                 android:id="@+id/tvScanResultDesc"
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:textColor="@color/text_secondary"
-                android:textSize="14sp" />
+                android:layout_marginTop="12dp"
+                android:text="The legendary king of Lanka."
+                android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
+                android:textColor="@color/text_secondary" />
 
         </LinearLayout>
-    </androidx.cardview.widget.CardView>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnScan"
+        style="@style/GoldButton"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_margin="24dp"
+        android:text="@string/start_scanning"
+        android:letterSpacing="0.1"
+        android:elevation="4dp"
+        app:layout_constraintBottom_toBottomOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

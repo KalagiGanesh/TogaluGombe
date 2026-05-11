@@ -26,21 +26,44 @@ class PuppetAdapter(
 
     override fun onBindViewHolder(holder: PuppetViewHolder, position: Int) {
         val puppet = puppets[position]
+        val context = holder.itemView.context
 
-        holder.binding.tvPuppetName.text = puppet.name
+        holder.binding.tvPuppetName.text = context.getString(puppet.nameResId)
 
-        // ✅ Senior Fix: Clear any stale color filters (tints) that might be applied to reused views
+        // Clear any stale color filters
         holder.binding.ivPuppet.colorFilter = null
 
         Glide.with(holder.binding.ivPuppet.context)
             .load(puppet.imageResId)
             .placeholder(android.R.drawable.ic_menu_gallery)
             .error(android.R.drawable.stat_notify_error)
+            .centerCrop()
             .into(holder.binding.ivPuppet)
 
         holder.itemView.setOnClickListener {
-            onItemClick(puppet)
+            // Subtle click animation
+            holder.itemView.animate()
+                .scaleX(0.95f)
+                .scaleY(0.95f)
+                .setDuration(100)
+                .withEndAction {
+                    holder.itemView.animate().scaleX(1f).scaleY(1f).setDuration(100).start()
+                    onItemClick(puppet)
+                }
+                .start()
         }
+        
+        // Entry animation
+        holder.itemView.alpha = 0f
+        holder.itemView.scaleX = 0.8f
+        holder.itemView.scaleY = 0.8f
+        holder.itemView.animate()
+            .alpha(1f)
+            .scaleX(1f)
+            .scaleY(1f)
+            .setDuration(500)
+            .setStartDelay(position * 50L)
+            .start()
     }
 
     override fun getItemCount(): Int = puppets.size

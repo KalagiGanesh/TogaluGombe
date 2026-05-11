@@ -1,7 +1,9 @@
 package com.example.togalugombe.model
 
 data class Artist(
-    val name: String,
-    val location: String,
-    val contact: String
+    val nameResId: Int,
+    val specialtyResId: Int,
+    val locationResId: Int,
+    val contact: String,
+    val imageResId: Int
 )
